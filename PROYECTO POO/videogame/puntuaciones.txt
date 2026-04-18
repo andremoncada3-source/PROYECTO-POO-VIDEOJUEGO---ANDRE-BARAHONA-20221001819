@@ -1,0 +1,10 @@
+Juan,2400
+Alejandor,1500
+Anónimo,800
+Piloto,600
+Anónimo,400
+Andre,100
+Anónimo,100
+Anónimo,100
+Anónimo,100
+Anónimo,100
